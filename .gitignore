@@ -1,0 +1,15 @@
+/leetcode
+/八股
+/计划进度
+/面经
+/memory
+
+*.html
+
+*.bak
+
+.env
+
+__pycache__/
+*.pyc
+
