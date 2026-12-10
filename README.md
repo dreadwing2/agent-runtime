@@ -1,6 +1,6 @@
 # Agent Runtime
 
-一个不依赖 LangChain / LlamaIndex 的本地 Agent 运行时，约 860 行 Python 从零实现。以每日求职学习流程为真实负载，持续自用。
+一个不依赖 LangChain / LlamaIndex 的本地 Agent 运行时，约 860 行 Python 从零实现。
 
 ## 核心能力
 
